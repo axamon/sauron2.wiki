@@ -5,7 +5,7 @@ Sauron2 permette l'inoltro vocale delle notifiche Nagios tramite API Twilio
 
 Creare un utente sul sistema operativo (ad esempio sauron)
 
-    sudo useradd -s /bin/false -rm sauron
+    sudo useradd -m sauron
 
 Scaricare tramite git il repository e salvarlo in /home/sauron:
 
