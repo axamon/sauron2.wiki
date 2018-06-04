@@ -8,8 +8,8 @@ Creare un utente sul sistema operativo (ad esempio sauron)
 
 Inserire l'utente sauron nel gruppo nagios, in caso di Check_mk al gruppo che può accedere ai log
 
-    sudo useradd -G nagios sauron
-    sudo useradd -G cdn sauron
+    sudo usermod -G nagios sauron
+    sudo usermod -G cdn sauron
 
 
 
