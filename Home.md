@@ -4,7 +4,7 @@ Sauron2 permette l'inoltro vocale delle notifiche Nagios tramite API Twilio
 
 Creare un utente sul sistema operativo (ad esempio sauron)
 
-    userass -s /bin/false -rm sauron
+    useradd -s /bin/false -rm sauron
 
 Inserire l'utente sauron nel gruppo nagios.
 
