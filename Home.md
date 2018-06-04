@@ -16,7 +16,9 @@ Inserire l'utente sauron nel gruppo nagios, in caso di Check_mk al gruppo che pu
 
     sudo usermod -G nagios sauron
 
-Se si vuole usare un altro user modifare il default nel file .sauron2.yaml
+Copiare il file .sauron2.yaml nella home directory dell'utente creato
+
+Se si vuole usare un altro user modifare il default nel file $HOME/.sauron2.yaml
 
 
 Ogni notifica di nagios inviata a  questo utente farà, in FOB (fuori orario base), scattare una chiamata telefonica al reperibile in turno.
